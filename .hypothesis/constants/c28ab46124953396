@@ -1,0 +1,4 @@
+# file: C:\Users\jmfel\AppData\Roaming\Python\Python314\site-packages\dash\dcc\RangeSlider.py
+# hypothesis_version: 6.151.9
+
+['RangeSlider', '__init__', '_explicit_args', 'allowCross', 'allow_direct_input', 'children', 'className', 'componentPath', 'count', 'dash_core_components', 'disabled', 'dots', 'drag', 'drag_value', 'id', 'included', 'local', 'marks', 'max', 'memory', 'min', 'mouseup', 'persisted_props', 'persistence', 'persistence_type', 'pushable', 'reverse', 'session', 'step', 'tooltip', 'updatemode', 'value', 'vertical', 'verticalHeight']

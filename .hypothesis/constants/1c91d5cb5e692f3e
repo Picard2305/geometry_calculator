@@ -1,0 +1,4 @@
+# file: C:\Users\jmfel\AppData\Roaming\Python\Python314\site-packages\dash\dcc\Slider.py
+# hypothesis_version: 6.151.9
+
+['Slider', '__init__', '_explicit_args', 'allow_direct_input', 'children', 'className', 'componentPath', 'dash_core_components', 'disabled', 'dots', 'drag', 'drag_value', 'id', 'included', 'local', 'marks', 'max', 'memory', 'min', 'mouseup', 'persisted_props', 'persistence', 'persistence_type', 'reverse', 'session', 'step', 'tooltip', 'updatemode', 'value', 'vertical', 'verticalHeight']

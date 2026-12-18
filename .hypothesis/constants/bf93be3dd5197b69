@@ -1,0 +1,4 @@
+# file: C:\Users\jmfel\AppData\Roaming\Python\Python314\site-packages\dash\dcc\Button.py
+# hypothesis_version: 6.151.9
+
+['Button', '__init__', '_explicit_args', 'accessKey', 'autoFocus', 'button', 'children', 'className', 'componentPath', 'contentEditable', 'dash_core_components', 'dir', 'disabled', 'draggable', 'false', 'form', 'formAction', 'formEncType', 'formMethod', 'formNoValidate', 'formTarget', 'hidden', 'id', 'inherit', 'lang', 'local', 'memory', 'n_blur', 'n_blur_timestamp', 'n_clicks', 'n_clicks_timestamp', 'name', 'persisted_props', 'persistence', 'persistence_type', 'reset', 'role', 'session', 'spellCheck', 'style', 'submit', 'tabIndex', 'title', 'true', 'type', 'value']

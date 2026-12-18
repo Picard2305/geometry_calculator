@@ -1,0 +1,4 @@
+# file: C:\Users\jmfel\AppData\Roaming\Python\Python314\site-packages\dash\dcc\Dropdown.py
+# hypothesis_version: 6.151.9
+
+['Dropdown', 'Labels', '__init__', '_explicit_args', 'auto', 'children', 'className', 'clear_search', 'clear_selection', 'clearable', 'closeOnSelect', 'componentPath', 'dash_core_components', 'debounce', 'deselect_all', 'disabled', 'id', 'labels', 'local', 'maxHeight', 'memory', 'multi', 'no_options_found', 'optionHeight', 'options', 'persisted_props', 'persistence', 'persistence_type', 'placeholder', 'search', 'search_value', 'searchable', 'select_all', 'selected_count', 'session', 'style', 'value']

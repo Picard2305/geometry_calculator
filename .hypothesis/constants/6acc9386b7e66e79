@@ -1,0 +1,4 @@
+# file: C:\Users\jmfel\AppData\Roaming\Python\Python314\site-packages\dash\dcc\Loading.py
+# hypothesis_version: 6.151.9
+
+['Loading', 'TargetComponents', '__init__', '_explicit_args', 'auto', 'children', 'circle', 'className', 'color', 'componentPath', 'cube', 'custom_spinner', 'dash_core_components', 'debug', 'default', 'delay_hide', 'delay_show', 'display', 'dot', 'fullscreen', 'graph', 'hide', 'id', 'local', 'memory', 'overlay_style', 'parent_className', 'parent_style', 'persisted_props', 'persistence', 'persistence_type', 'session', 'show', 'show_initially', 'style', 'target_components', 'type']
